@@ -14,4 +14,5 @@ First release.
   they will do before changing anything.
 - The Windows installer sets up VoiceMeeter's incoming stream, asks for your
   headphones and remembers the choice.
+- Licensed under the GNU General Public License, version 3.
 - Settings file (`config/config.json`), including the Frame's SSH address.

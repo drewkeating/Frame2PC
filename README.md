@@ -122,4 +122,5 @@ the VBAN port to the internet.
 
 ## License
 
-[MIT](LICENSE)
+Copyright (C) 2026 Frame2PC contributors. Released under the
+[GNU General Public License, version 3](LICENSE) (GPL-3.0-only).
