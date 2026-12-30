@@ -1,0 +1,14 @@
+{
+  "steam_frame": {
+    "ssh_address": "steamos@frame:22",
+    "fallback_output": "Built-in speakers"
+  },
+  "voicemeeter": {
+    "hardware_out": ""
+  },
+  "vban_server": {
+    "pc_ip": "",
+    "port": 6980,
+    "stream_name": "SteamFrame"
+  }
+}
